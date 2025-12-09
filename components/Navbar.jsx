@@ -63,7 +63,7 @@ const Navbar = () => {
 
             <div className="flex flex-1 items-center justify-center md:items-stretch md:justify-start">
               {/* <!-- Logo --> */}
-              <Link className="flex flex-shrink-0 items-center" href="/">
+              <Link className="flex shrink-0 items-center" href="/">
                 <Image className="h-10 w-auto" src={logo} alt="PropertyPulse" />
 
                 <span className="hidden md:block text-white text-2xl font-bold ml-2">
@@ -112,7 +112,7 @@ const Navbar = () => {
                       <button
                         key={index}
                         onClick={() => signIn(provider.id)}
-                        className="flex items-center text-white bg-gray-700 hover:bg-gray-900 hover:text-white rounded-md px-3 py-2"
+                        className="btn flex items-center text-white bg-gray-700 hover:bg-gray-400 hover:text-gray-200 hover:cursor-pointer rounded-md px-3 py-2"
                       >
                         <FaGoogle className="mr-2" />
                         <span>Login or Register</span>
@@ -128,7 +128,7 @@ const Navbar = () => {
                 <Link href="/messages" className="relative group">
                   <button
                     type="button"
-                    className="relative rounded-full bg-gray-800 p-1 text-gray-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800"
+                    className="btn relative rounded-full bg-gray-800 p-1 text-gray-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800"
                   >
                     <span className="absolute -inset-1.5"></span>
                     <span className="sr-only">View notifications</span>
@@ -154,7 +154,7 @@ const Navbar = () => {
                   <div>
                     <button
                       type="button"
-                      className="relative flex rounded-full bg-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800"
+                      className="btn relative flex rounded-full bg-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800"
                       id="user-menu-button"
                       aria-expanded="false"
                       aria-haspopup="true"
@@ -176,7 +176,7 @@ const Navbar = () => {
                   {isProfileMenuOpen && (
                     <div
                       id="user-menu"
-                      className="absolute right-0 z-10 mt-2 w-48 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none"
+                      className="btn absolute right-0 z-10 mt-2 w-48 origin-top-right rounded-md bg-white py-1 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none"
                       role="menu"
                       aria-orientation="vertical"
                       aria-labelledby="user-menu-button"
@@ -204,7 +204,7 @@ const Navbar = () => {
                       </Link>
                       <button
                         href="#"
-                        className="block px-4 py-2 text-sm text-gray-700"
+                        className=" block px-4 py-2 text-sm text-gray-700"
                         role="menuitem"
                         tabIndex="-1"
                         id="user-menu-item-2"
@@ -262,7 +262,7 @@ const Navbar = () => {
                   <button
                     onClick={() => signIn(provider.id)}
                     key={index}
-                    className="flex items-center text-white bg-gray-700 hover:bg-gray-900 hover:text-white rounded-md px-3 py-2 my-4"
+                    className="btn flex items-center text-white bg-gray-700 hover:bg-gray-500 hover:text-gray-200 rounded-md px-3 py-2 my-4"
                   >
                     <FaGoogle className="mr-2" />
                     <span>Login or Register</span>

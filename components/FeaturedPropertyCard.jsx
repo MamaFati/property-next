@@ -76,7 +76,7 @@ const FeauredPropertyCard = ({property}) => {
               </div>
               <Link
                 href={`/properties/${property._id}`}
-                className="h-[36px] bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-center text-sm"
+                className="h-9 bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-center text-sm"
               >
                 Details
               </Link>

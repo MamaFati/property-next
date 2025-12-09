@@ -1,1 +1,58 @@
 @import "tailwindcss";
+
+.hero-header{
+    animation : 10s linear 5s infinite normal  fade ;
+    transition: 7s ease ;
+}
+.hero-p{
+    animation : 10s linear 5s infinite normal  fadeout ;
+    transition: 7s ease ;
+
+}
+button{
+    transition: background-color 1s ease-in-out;
+
+}
+img{
+    transform: all 3s ease-in 1s;
+}
+img:hover{
+    -webkit-filter: brightness(75%) contrast(87%) grayscale(8%) hue-rotate(6deg) opacity(98%) saturate(87%);
+    filter: brightness(75%) contrast(87%) grayscale(8%) hue-rotate(6deg) opacity(98%) saturate(87%);
+}
+h2{
+    animation: customAni 4s linear 2s infinite normal none;
+}
+ 
+/* Copy this code after the above code */
+@keyframes customAni {
+  0%,
+  50%,
+  100% {
+	opacity: 1;
+  }
+
+  25%,
+  75% {
+	opacity: 0;
+  }
+}
+
+
+
+@keyframes fade{
+    0%{transform: scale(2, 0.5);;
+        opacity: 0;
+    }
+    100%{transform: translateY(0);
+        opacity: 1; 
+    }
+}
+@keyframes fadeout{
+    0%{transform: translateY(-100%);
+        opacity: 1;
+    }
+    100%{transform: translateX(0);
+        opacity: 0; 
+    }
+}
